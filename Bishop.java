@@ -1,6 +1,6 @@
 package GameOfChess;
 
-public class Bishop extends ChessPiece {
+public class Bishop extends ChessPiece { // класс Слон, наследующийся от ChessPiece
 
     public Bishop(String color) {
         super(color);
@@ -17,8 +17,7 @@ public class Bishop extends ChessPiece {
     }
 
     @Override
-    public boolean canMoveToPosition(ChessBoard chessBoard, int line, int column,
-                                     int toLine, int toColumn) {
+    public boolean canMoveToPosition(ChessBoard chessBoard, int line, int column, int toLine, int toColumn) {
         if (!isMoveValid(chessBoard, line, column, toLine, toColumn)) {
             return false;
         }

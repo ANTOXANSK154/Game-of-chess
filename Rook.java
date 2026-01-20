@@ -1,6 +1,6 @@
 package GameOfChess;
 
-public class Rook extends ChessPiece {
+public class Rook extends ChessPiece { // класс Ладья, наследующийся от ChessPiece
 
     public Rook(String color) {
         super(color);
@@ -17,8 +17,7 @@ public class Rook extends ChessPiece {
     }
 
     @Override
-    public boolean canMoveToPosition(ChessBoard chessBoard, int line, int column,
-                                     int toLine, int toColumn) {
+    public boolean canMoveToPosition(ChessBoard chessBoard, int line, int column, int toLine, int toColumn) {
         if (!isMoveValid(chessBoard, line, column, toLine, toColumn)) {
             return false;
         }
@@ -47,7 +46,7 @@ public class Rook extends ChessPiece {
     }
 
     private boolean isWithinBoard(int line, int column) {
-        return line >= 0 && line <= 7 && column >= 0 && column <= 7;
+        return line >= 0 && line <= 7 && column >= 0 && column <= 7; // Проверка, что координаты внутри доски
     }
 
     private boolean isPathClear(ChessBoard chessBoard, int line, int column,

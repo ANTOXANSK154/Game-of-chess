@@ -27,8 +27,6 @@ public class ChessBoard { // класс "Шахматная доска"
                     board[startLine][startColumn].setCheck(false);
                 }
 
-                // Фигура на целевой клетке будет "съедена" автоматически,
-                // так как мы просто перезаписываем ссылку
                 board[endLine][endColumn] = board[startLine][startColumn];
                 board[startLine][startColumn] = null;
                 this.nowPlayer = this.nowPlayerColor().equals("White") ? "Black" : "White";
